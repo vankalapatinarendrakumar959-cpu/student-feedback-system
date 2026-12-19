@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .demo-banner {
+            background: #f1f5f9;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+            text-align: center;
+            padding: 0.45rem 1rem;
+        }
+        .demo-banner a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .demo-banner a:hover {
+            text-decoration: underline;
+        }
+        .link-btn {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 0.82rem;
+            text-decoration: underline;
+            padding: 0;
+        }
+        .link-btn:hover {
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="demo-banner">
+        Interactive browser preview of the Java + JSP + JDBC + MVC web app &mdash; data is saved locally in your browser.
+        <a href="https://github.com/vankalapatinarendrakumar959-cpu/student-feedback-system" target="_blank" rel="noopener">View source on GitHub</a>
+    </div>
+
+    <header class="navbar" id="navbar"></header>
+
+    <main class="container" id="app"></main>
+
+    <footer>
+        <p>&copy; 2026 Student Feedback System &middot; Java, JSP, Servlets, JDBC &amp; MySQL &middot; <button type="button" class="link-btn" id="resetDemoBtn">Reset sample data</button></p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

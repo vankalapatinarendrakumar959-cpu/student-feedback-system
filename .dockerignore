@@ -1,0 +1,11 @@
+target
+jre
+lib
+docs
+.git
+.gitignore
+server.py
+PROJECT_REPORT.md
+VIVA_QUESTIONS.md
+*.bat
+*.md

@@ -1,0 +1,25 @@
+# Build artifacts
+target/
+*.war
+*.class
+
+# Local IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local-only helper scripts and bundled runtime (not part of the Maven project)
+jre/
+lib/
+server.py
+src/main/java/com/feedback/runner/
+*.bat
+
+# Personal study/report notes kept locally
+VIVA_QUESTIONS.md
+PROJECT_REPORT.md
